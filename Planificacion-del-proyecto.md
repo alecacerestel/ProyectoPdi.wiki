@@ -37,6 +37,23 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |O5 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O6 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
-
+| Objetivo/Logro | Inicio | Final | 25-09-2023 | 02-10-2023 | 09-10-2023 | 16-10-2023 | 23-10-2023 | 30-10-2023 | 06-11-2023 | 13-11-2023 | 20-11-2023 | 27-11-2023 | 04-11-2023 | Responsable |
+|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
+| O1 | 25-09-2023 |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
+| O1.1 | 14-09-2023 | 01-10-2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
+| O1.2 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Cáceres |
+| O1.3 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Machuca |
+| O2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O2.1 | 01-10-2023 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O2.2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O3.1 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Aguilera-Zamora |
+| O3.2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O3.3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O4.1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O4.2 | 22-09-2023 |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Machuca |
+| O5 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Zamora |
+| O6 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Machuca |
 ## Acerca de los archivos
 Cuando tengamos archivos del proyecto aquí se encontrará una pequeña descripción de cada uno.  
