@@ -7,7 +7,7 @@ El sistema debe ser capaz de detectar la pelota.
 * Segmentación de la pelota: 
 El sistema debe aislar la pelota de los otros objetos.
 * Detección de contacto con la línea: 
-EL sistema debe ser capaz de identificar el momento de contacto el suelo.
+EL sistema debe ser capaz de identificar el momento de contacto con el suelo.
 * Entrenamiento del modelo:
 Si decidimos usar deep-learning, el sistema debe ser capaz de permitir el entrenamiento del modelo.
 * Escalabilidad:
