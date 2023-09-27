@@ -10,7 +10,7 @@ Similar al VAR del fútbol, este sistema utiliza cámaras y software para determ
 
 
 ## Propuesta de solución
-Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie. Para así poder determinar donde cayo el balón.
+Desarrollar un sistema basado en procesamiento de imágenes en donde se haga un seguimiento al balon con una cámara para determinar por cual lado de la cancha hace contacto con el suelo y utilizar la cámara que se encuentra apuntando hacia ese sector de la cancha, luego hacer una selección de frame en el video mediante el cual podremos extraer el momento de contacto entre el balón y la superficie para así determinar si es una jugada válida.
 
 
 ## Estado del arte/técnica y sus referencias
