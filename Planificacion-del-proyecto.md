@@ -9,16 +9,11 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 * Objetivo 4: Evaluar rendimiento del procesamiento
 * Objetivo 5: Evaluar mejoras o posibles cambios
 ## HITOS
-| Hito1          | Hito2          | Hito3          |
-| -------------- | -------------- | -------------- |
-| Objetivo General | Objetivos Específicos  |
-| Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
-| Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
-| Hito1          | Hito2          | Hito3          |
-| -------------- | -------------- | -------------- |
-| Objetivo General | Objetivos Específicos  |
-| Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
-| Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
+| Objetivos      | Hito1          | Hito2          | Hito3          |
+| -------------- | -------------- | -------------- | -------------- |
+| Objetivo General | Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
+| Objetivos Específicos | Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
+
 
 
 ## Actividades y logros
