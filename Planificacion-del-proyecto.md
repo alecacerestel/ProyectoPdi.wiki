@@ -14,7 +14,7 @@ Poder desarrollar un sistema, cuya función es la de ayudar a determinar si los 
 | O1 investigación de diferentes funciones y herramientas    | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
 | O1.1 Investigar y determinar que resultados son los mas convenientes para el sistema deseado | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
 | O1.2 Implementación de estas funciones y métodos | Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
-| O2 Estabilización de video, para disminuir el movimiento de este | Aguilera-Machuca |  | 22-09-2023 | 15-10-2023 | 0% |
+| O2 Estabilización de video, para disminuir el movimiento de este | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
 | O2.1 Investigar sobre métodos que proporcionen una solución | Aguilera | Aguilera 100% | 25-09-2023 | 31-09-2023 | 10% |
 | O2.3 | Celda 7,2    | Celda 7,3    | Celda 7,4    | Celda 7,5    | Celda 7,6    |
 | O3 Obtener contornos del balón y la línea que marca el área de juego    | Celda 8,2    | Celda 8,3    | Celda 8,4    | Celda 8,5    | Celda 8,6    |
