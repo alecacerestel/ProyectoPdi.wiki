@@ -1,3 +1,4 @@
+# Requisitos del sistema
 ## Requisitos funcionales
 * Captura de video: 
 El sistema debe procesar video desde grabaciones de partidos.
@@ -38,7 +39,7 @@ Interfaces externas que el sistema debe satisfacer
   * Respuesta: El sistema debe permitir la configuración y adaptación de nuevos parámetros, esto con el objetivo de que no sea susceptible a los cambios de luz o algún otro parámetro externo. 
 
 
-## Requisitos de ambiente
+# Requisitos de ambiente
 ## Hardware de desarrollo
 Hardware mínimo necesario para el desarrollo del proyecto. 
 1. Cámaras: 
@@ -60,3 +61,5 @@ Los árbitros son el usuario final principal, ya que, utilizarían el sistema pa
 
 * Entrenadores y personal técnico: 
 Todo el personal de un equipo debería poder acceder a este sistema, con el objetivo de revisar y analizar el rendimiento del equipo, asimismo identificar momentos claves. 
+
+Consideramos que nuestros usuarios son personas que participan activamente del deporte.
