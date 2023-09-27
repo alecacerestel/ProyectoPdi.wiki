@@ -3,11 +3,12 @@
 Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie de juego. Esto lo haremos mediante diferentes herramientas ofrecidas por la librería openCV y de técnicas aprendidas en el curso.
 
 ## Objetivos Específicos
-* Objetivo 1: Investigación de las funciones de la librería openCV, además de técnicas y métodos que faciliten analizar los fotogramas del video
-* Objetivo 2: Estabilización de video, para disminuir el movimiento de este
-* Objetivo 3: Obtener contornos del balón y la línea que marca el área de juego
-* Objetivo 4: Evaluar rendimiento del procesamiento
-* Objetivo 5: Evaluar mejoras o posibles cambios
+* Objetivo 1: Investigación de las funciones  y herramientas para diferenciación de objetos de interés
+* Objetivo 2: Pruebas de filtros seleccionados
+* Objetivo 3: Determinación del frame de interés 
+* Objetivo 4: Funciones a utilizar para el frame de interés
+* Objetivo 5: Evaluar rendimiento del procesamiento
+* Objetivo 6: Evaluar mejoras o posibles cambios
 ## Hitos
 | Objetivos      | Hito 1          | Hito 2          | Hito 3          |
 | -------------- | -------------- | -------------- | -------------- |
@@ -22,17 +23,18 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | O1.1 Investigar métodos asociados a analisis de videos  | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
 | 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Cáceres-Cáceres|50-50|/010/2023|/11/2023/%|
 | 01.3 Elección de filtros para la eliminacion de ruido, resaltado de bordes del balón y cambios de intensidad|
-| O1.4 Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
-| 01.5 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|
-| 02 Determinación del frame de interés
-| 02.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha
-| 02.2 Separar el frame del video original generando un nuevo archivo|
-| 02.3 Generar una repetición del frame de interés|
-| 03 Funciones a utilizar para el frame de interés
-| 03.1 Investigación de librerías de Opencv para determinar si el balón esta dentro o fuera de la cancha de juego
-| 03.2 Implementar función de pausado del frame para determinar si esta en contacto con la línea de fondo  o no | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
-|O4 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
-|O5 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
+| 02 Pruebas de los filtros seleccionados|
+| O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
+| 02.2 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|
+| 03 Determinación del frame de interés
+| 03.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha
+| 03.2 Separar el frame del video original generando un nuevo archivo|
+| 03.3 Generar una repetición del frame de interés|
+| 04 Funciones a utilizar para el frame de interés
+| 04.1 Investigación de librerías de Opencv para determinar si el balón esta dentro o fuera de la cancha de juego
+| 04.2 Implementar función de pausado del frame para determinar si esta en contacto con la línea de fondo  o no | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
+|O5 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
+|O6 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
 
 ## Acerca de los archivos
