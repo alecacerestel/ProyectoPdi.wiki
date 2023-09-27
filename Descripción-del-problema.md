@@ -10,7 +10,7 @@ Similar al VAR del fútbol, este sistema utiliza cámaras y software para determ
 
 
 ## Propuesta de solución
-Como equipo planteamos la siguiente solución. Desarrollar un sistema de selección de frames en videos mediante el cual podremos extraer el momento de contacto entre la pelota y la superficie. Esta solución se basará en procesamiento de imágenes para proporcionar un frame de alta calidad que capture el instante de la interacción.
+Como equipo planteamos la siguiente solución. Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie. Para así poder determinar si el balón se encuentra en juego.
 
 ## Estado del arte/técnica y sus referencias
 * Filtrado de Imágenes: Utilizar filtros para realzar características específicas. Por ejemplo, se pueden aplicar filtros para resaltar bordes, como los filtros Sobel, Canny o Laplacian, o para detectar cambios en la intensidad de los colores, como por ejemplo, la funcion inRange de openCV que ayuda a la segmentacion del balon por su color. Cabe mencionar que tambien se hara uso del filtrado de ruido, y para esto se usara el filtro Gaussiano, pues de momento no se prevee un exceso de sal y pimienta en los fotogramas (AQUI AGREGREN LA FOTO DE LA PPT)
