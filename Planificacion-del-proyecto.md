@@ -12,9 +12,12 @@ Milestone 1:
 ## Actividades y logros
 |              | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| Milestone 1    |              |    |    |     |    |
+| Milestone 1  | | | | | |
 | Celda 2,1    | Celda 2,2    | Celda 2,3    | Celda 2,4    | Celda 2,5    | Celda 2,6    |
 | Celda 3,1    | Celda 3,2    | Celda 3,3    | Celda 3,4    | Celda 3,5    | Celda 3,6    |
+| Celda 4,1    | Celda 4,2    | Celda 4,3    | Celda 4,4    | Celda 4,5    | Celda 4,6    |
+| Celda 5,1    | Celda 5,2    | Celda 5,3    | Celda 5,4    | Celda 5,5    | Celda 5,6    |
+| Celda 5,1    | Celda 5,2    | Celda 5,3    | Celda 5,4    | Celda 5,5    | Celda 5,6    |
 ## Carta Gantt.
 
 ## Acerca de los archivos
