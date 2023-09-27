@@ -22,7 +22,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas para la diferenciación de los objetos de interés | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
 | O1.1 Investigar métodos asociados a analisis de videos  | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
-| 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Cáceres-Cáceres|50-50|/010/2023|/11/2023|%
+| 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Cáceres-Cáceres|50-50|-10-2023|-11-2023|%
 | 01.3 Elección de filtros para la eliminacion de ruido, resaltado de bordes del balón y cambios de intensidad|machuca-caceres|100%|-09-2023|-10-2023|%
 | 02 Pruebas de los filtros seleccionados|
 | O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
