@@ -22,7 +22,7 @@ Si se aumentan la cantidad de cámaras, esperamos el sistema pueda llegar a ser 
 * Robusto:
 El sistema debe ser capaz de funcionar correctamente en condiciones adversas como lo puede la luz variable, calidad del video y la configuración de la cámara (los fps por ejemplos).
 * Costo:
-El costo de implementar el sistema no debe ser muy grande, planteamos como objetivo que se pueda implementar con una cámara de teléfono y un computador. 
+El costo de implementar el sistema no debe ser muy grande, planteamos como objetivo que se pueda implementar con una cámara de teléfono y un computador para procesar los videos.
 
 ## Requisitos de interfaces
 Interfaces externas que el sistema debe satisfacer
@@ -34,7 +34,7 @@ Interfaces externas que el sistema debe satisfacer
   * Evento: Interacción de los usuarios, tales como iniciar la revisión de un momento en específico.
   * Respuesta: El sistema recibe comandos del usuario a través de la interfaz de usuario y responde de acuerdo a las solicitudes, como mostrar la repetición de un punto.
  
-2. Interfaz de configuración:
+3. Interfaz de configuración:
   * Evento: Configuración y calibración del sistema.
   * Respuesta: El sistema debe permitir la configuración y adaptación de nuevos parámetros, esto con el objetivo de que no sea susceptible a los cambios de luz o algún otro parámetro externo. 
 
@@ -46,14 +46,16 @@ Hardware mínimo necesario para el desarrollo del proyecto.
 Planeamos usar cámaras de teléfonos celulares, pero ya que la calidad de imágenes varias mucho entre dispositivo, decidimos grabar a 1080p a 60 fps, con iso min,max = [100,400], haciendo uso de filtros de densidad neutra dependiendo de la luz, buscamos que la imagen sea lo más similar independiente las condiciones de luz o el espacio. 
 2. Computador:
 El sistema estará pensado para funcionar en una computadora
-3. Equipamiento para instalación:
-Al presentar un proyecto, es sumamente importa la presentación, por lo cual, planeamos instalarnos con un mantel, de manera que la presentación sea más formal y profesional. 
+
 ## Software de desarrollo
-En base a lo visto en clases esperamos utilizar como lenguaje de programación python, ya que, hay gran variedad de bibliotecas que nos ayudaran a resolver la problemática. 
+En base a lo visto en clases esperamos utilizar como lenguaje de programación python, ya que, hay gran variedad de bibliotecas que nos ayudaran a resolver la problemática. Asimismo, no nos cerramos a la posibilidad de usar otro lenguaje de programación como c++.
+
 Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cambiar a futuro debido a la complejidad). 
 ## Datasets e Imágenes/Videos de Prueba
-Aquí se encontrarán links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
-## Perfiles de usuario (mejorable)
+
+Aquí se encontrarán los links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
+## Perfiles de usuario
+
 Ya que nuestro proyecto se enfoca en el volleyball, los usuarios esperados serán participes de este deporte. 
 
 * Árbitros:
