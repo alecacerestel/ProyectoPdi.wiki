@@ -19,6 +19,8 @@ Desarrollar un sistema basado en procesamiento de imágenes en donde se haga un 
 
 * Cambio de posición: Si un objeto, como una pelota, se mueve de manera notable, generará grandes cambios en los píxeles de la imagen entre un frame y el siguiente. Por lo que, sabiendo esto, podríamos usar un algoritmo ya existente para identificar estos cambios, es posible usar el algoritmo de Kalman o el seguimiento de puntos clave.
 
+*Seguimiento del balón: Hacer seguimiento de un balón es un tópico que es de interes es la mayoría de deportes y podemos encontrar múltiples técnicas para este proposito, como por ejemplo, a tráves de openCV y Tensorflow se puede entrenar una red neuronal y aplicar cierta lógica respecto a las trrayectorías para detectar el movimiento del balón, tambien,
+
 * Deep learning (Opcional, lo estamos conversando):
 Encontramos un proyecto bastante similar, el cual enseñaba a una computadora a seguir una imagen. Nos parece algo muy útil, pero no entendemos muy bien esta tecnología ni cómo debemos entrenarla.
 
