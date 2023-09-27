@@ -22,9 +22,22 @@ Si se aumentan la cantidad de cámaras, esperamos el sistema pueda llegar a ser 
 El sistema debe ser capaz de funcionar correctamente en condiciones adversas como lo puede la luz variable, calidad del video y la configuración de la cámara (los fps por ejemplos).
 * Costo:
 El costo de implementar el sistema no debe ser muy grande, planteamos como objetivo que se pueda implementar con una cámara de teléfono y un computador. 
-EN PROCESO
 
 ## Requisitos de interfaces
+Interfaces externas que el sistema debe satisfacer
+1. Interfaz de cámara:
+  * Evento:
+  * Respuesta: 
+
+2. Interfaz de usuario:
+  * Evento:
+  * Respuesta: 
+ 
+2. Interfaz de configuración:
+  * Evento:
+  * Respuesta: 
+
+
 ## Requisitos de ambiente
 ## Hardware de desarrollo
 ## Software de desarrollo
