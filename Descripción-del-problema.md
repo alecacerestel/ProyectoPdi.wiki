@@ -10,7 +10,7 @@ Similar al VAR del fútbol, este sistema utiliza cámaras y software para determ
 
 
 ## Propuesta de solución
-Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie. Para así poder determinar si el balón se encuentra en juego.
+Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie. Para así poder determinar cayo el balón.
 
 
 ## Estado del arte/técnica y sus referencias
