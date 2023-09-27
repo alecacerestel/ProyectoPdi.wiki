@@ -56,7 +56,7 @@ Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cam
 Aquí se encontrarán los links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
 ## Perfiles de usuario
 
-Ya que nuestro proyecto se enfoca en el volleyball, los usuarios esperados serán participes de este deporte. 
+Ya que nuestro proyecto se enfoca en el voleibol, los usuarios esperados serán participes de este deporte. 
 
 * Árbitros:
 Los árbitros son el usuario final principal, ya que, utilizarían el sistema para tomar decisiones precisas en situaciones que lo ameriten.
