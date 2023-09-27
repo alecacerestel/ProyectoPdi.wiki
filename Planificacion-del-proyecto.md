@@ -8,16 +8,15 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 * Objetivo 3: Obtener contornos del balón y la línea que marca el área de juego
 * Objetivo 4: Evaluar rendimiento del procesamiento
 * Objetivo 5: Evaluar mejoras o posibles cambios
-## HITOS
-| Objetivos      | Hito1          | Hito2          | Hito3          |
+## Hitos
+| Objetivos      | Hito 1          | Hito 2          | Hito 3          |
 | -------------- | -------------- | -------------- | -------------- |
-| Objetivo General | Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
-| Objetivos Específicos | Tu texto aquí  | Tu texto aquí  | Tu texto aquí  |
+| Objetivo General | Analisis de línea final de la cancha | Análisis de lineas laterales y línea final de la cancha | Analisis de cancha completa  |
 
 
 
-## Actividades y logros
-|              | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
+## Actividades y logros para Hito 1
+|       Actividad  | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas    | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
 | O1.1 Investigar y determinar que resultados son los mas convenientes para el sistema deseado | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
@@ -26,7 +25,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | O2.1 Investigar sobre métodos que proporcionen una solución | Aguilera | Aguilera 100% | 25-09-2023 | 31-09-2023 | 10% |
 | O2.2 Incorporar posibles soluciones al modelo | Machuca-Caceres | Machuca 50% - Caceres 50% | 05-10-2023 | 20-10-2023 | 0% |
 | O3 Obtener contornos del balón y la línea que marca el área de juego    | Caceres-Caceres-Machuca | 60% | 23-11-2023 | 30-11-2023 | 0% |
-| O3.1 Encontrar posibles algoritmos para obtecion de contornos| Caceres | Caceres 100% | 23-11-2023 | 30-11-2023 | 0% |
+| O3.1 Encontrar posibles algoritmos para obtención de contornos| Caceres | Caceres 100% | 23-11-2023 | 30-11-2023 | 0% |
 |O4 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O5 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
