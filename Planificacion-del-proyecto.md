@@ -19,18 +19,18 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |       Actividad  | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas para la diferenciación de los objetos de interés | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
-| O1.1 Investigar métodos asociados a la ...  | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
+| O1.1 Investigar métodos asociados a analisis de videos  | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
 | 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Cáceres-Cáceres|50-50|/010/2023|/11/2023/%|
 | 01.3 Elección de filtros para la eliminacion de ruido, resaltado de bordes del balón y cambios de intensidad|
 | O1.4 Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
 | 01.5 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|
-| 02 Determinación del frame
+| 02 Determinación del frame de interés
 | 02.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha
-| O2 Estabilización de video, para disminuir el movimiento de este | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
-| O2.1 Investigar sobre métodos que proporcionen una solución | Aguilera | Aguilera 100% | 25-09-2023 | 31-09-2023 | 10% |
-| O2.2 Incorporar posibles soluciones al modelo | Machuca-Caceres | Machuca 50% - Caceres 50% | 05-10-2023 | 20-10-2023 | 0% |
-| O3 Obtener contornos del balón y la línea que marca el área de juego    | Caceres-Caceres-Machuca | 60% | 23-11-2023 | 30-11-2023 | 0% |
-| O3.1 Encontrar posibles algoritmos para obtención de contornos| Caceres | Caceres 100% | 23-11-2023 | 30-11-2023 | 0% |
+| 02.2 Separar el frame del video original generando un nuevo archivo|
+| 02.3 Generar una repetición del frame de interés|
+| 03 Funciones a utilizar para el frame de interés
+| 03.1 Investigación de librerías de Opencv para determinar si el balón esta dentro o fuera de la cancha de juego
+| 03.2 Implementar función de pausado del frame para determinar si esta en contacto con la línea de fondo  o no | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
 |O4 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O5 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
