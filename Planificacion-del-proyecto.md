@@ -27,7 +27,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | 02 Pruebas de los filtros seleccionados|
 | O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
 | 02.2 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|||-09-2023|-10-2023|%
-| 03 Determinación del frame de interés||||-09-2023|-10-2023|%
+| 03 Determinación del frame de interés|||-09-2023|-10-2023|%
 | 03.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha|caceres-aguilera-zamora||-09-2023|-10-2023|%
 | 03.2 Separar el frame del video original generando un nuevo archivo|||-09-2023|-10-2023|
 | 03.3 Generar una repetición del frame de interés|||-09-2023|-10-2023|%
