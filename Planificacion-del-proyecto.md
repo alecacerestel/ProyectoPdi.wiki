@@ -36,6 +36,17 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |O5 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O6 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
-
+| Objetivo/Logro | Fecha comienzo | Fecha termino |
+|--------------|--------------|--------------|
+| O1 | 25-09-2023 | No terminado |
+| O1.1 | 14-09-2023 | No terminado |
+| O1.2 | 01-10-2023 | No terminado |
+| O2 | 22-09-2023 | No terminado |
+| O2.1 | 25-09-2023 | No terminado |
+| O2.2 | 05-10-2023 | No terminado |
+| O3 | 23-11-2023 | No terminado |
+| O3.1 | 30-11-2023 | No terminado |
+| O4 | No definido | No terminado |
+| O5 | No definido | No terminado |
 ## Acerca de los archivos
 Cuando tengamos archivos del proyecto aquí se encontrará una pequeña descripción de cada uno.  
