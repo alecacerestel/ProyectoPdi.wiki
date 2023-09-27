@@ -1,8 +1,6 @@
 
 ## Objetivo general
-Poder desarrollar un sistema, cuya función es la de ayudar a determinar si los balones de voleibol caen fuera o dentro del campo de juego, mediante diferentes herramientas ofrecidas por la librería openCV y de técnicas aprendidas en el curso. Este sistema recibe un video del balón cayendo cerca de la lineal que delimita el campo de juego.
-
-Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie
+Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie de juego. Esto lo haremos mediante diferentes herramientas ofrecidas por la librería openCV y de técnicas aprendidas en el curso.
 
 ## Objetivos Específicos
 * Objetivo 1: Investigación de las funciones de la librería openCV, además de técnicas y métodos que faciliten analizar los fotogramas del video
