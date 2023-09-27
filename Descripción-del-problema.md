@@ -14,7 +14,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 
 
 ## Estado del arte/técnica y sus referencias
-* Filtrado de Imágenes: Utilizar filtros para realzar características específicas. Por ejemplo, se pueden aplicar filtros para resaltar bordes, como los filtros Sobel, Canny o Laplacian, o para detectar cambios en la intensidad de los colores, como, por ejemplo, la función inRange de openCV que ayuda a la segmentación del balón por su color. Cabe mencionar que también se hará uso del filtrado de ruido, y para esto se usará el filtro Gaussiano, pues de momento no se prevé un exceso de sal y pimienta en los fotogramas. 
+* Filtrado de Imágenes: Utilizar filtros para realzar características específicas. Por ejemplo, se pueden aplicar filtros para resaltar bordes, como los filtros Sobel, Canny o Laplacian, o para detectar cambios en la intensidad de los colores, como, por ejemplo, la función inRange de openCV que ayuda a la segmentación del balón por su color. Cabe mencionar que también se hará uso del filtrado de ruido, y para esto se usará el filtro Gaussiano o filtro de mediana , pues de momento no se prevé un exceso de sal y pimienta en los fotogramas. 
 
 * Segmentación de Objetos: Si segmentamos una imagen del video en la cual está nuestro punto de interés, estaremos aislando la pelota del fondo de la cancha en el video. Esto simplifica la tarea de identificar cuándo la pelota está en contacto con la línea. Para lograr esto podemos emplear la segmentación de los contornos del balón, usando la función findContours de openCV.
 
