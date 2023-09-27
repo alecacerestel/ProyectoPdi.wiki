@@ -10,7 +10,7 @@ Poder desarrollar un sistema, cuya función es la de ayudar a determinar si los 
 
 ## Actividades y logros
 |              | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance | Comentarios |
-|--------------|--------------|--------------|--------------|--------------|--------------|
+|--------------|--------------|--------------|--------------|--------------|--------------| |
 | O1 investigación de diferentes funciones y herramientas    | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% | |
 | O1.1 Investigar y determinar que resultados son los mas convenientes para el sistema deseado | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% | |
 | O1.2 Implementación de estas funciones y métodos | Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% | |
