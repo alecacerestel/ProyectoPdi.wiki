@@ -12,7 +12,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 * Objetivo 3: Determinación del frame de interés 
 * Objetivo 4: Funciones a utilizar para el frame de interés
 * Objetivo 5: Evaluar rendimiento del procesamiento
-* Objetivo 6: Evaluar mejoras o posibles cambios
+* Objetivo 6: Evaluar mejoras o posibles cambios para el siguiente Hito
 
 
 
