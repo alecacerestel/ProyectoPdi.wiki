@@ -5,8 +5,8 @@ Poder desarrollar un sistema, cuya función es la de ayudar a determinar si los 
 * Objetivo 1: Investigación de las funciones de la librería openCV, además de técnicas y métodos que faciliten analizar los fotogramas del video
 * Objetivo 2: Estabilización de video, para disminuir el movimiento de este
 * Objetivo 3: Obtener contornos del balón y la línea que marca el área de juego
-* Objetivo 4:
-* Objetivo 5:
+* Objetivo 4: Evaluar rendimiento del procesamiento
+* Objetivo 5: Evaluar mejoras o posibles cambios
 
 ## Actividades y logros
 |              | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
@@ -19,6 +19,8 @@ Poder desarrollar un sistema, cuya función es la de ayudar a determinar si los 
 | O2.3 | Celda 7,2    | Celda 7,3    | Celda 7,4    | Celda 7,5    | Celda 7,6    |
 | O3 Obtener contornos del balón y la línea que marca el área de juego    | Celda 8,2    | Celda 8,3    | Celda 8,4    | Celda 8,5    | Celda 8,6    |
 | O3.1 | Celda 9,2    | Celda 9,3    | Celda 9,4    | Celda 9,5    | Celda 9,6    |
+|O4 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
+|O5 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
 
 ## Acerca de los archivos
