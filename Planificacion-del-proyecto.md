@@ -1,18 +1,19 @@
 
 ## Objetivo general
 Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una selección de frames en videos mediante el cual podremos extraer el momento de contacto entre el balón y la superficie de juego. Esto lo haremos mediante diferentes herramientas ofrecidas por la librería openCV y de técnicas aprendidas en el curso.
+## Hitos
+| Objetivos      | Hito 1          | Hito 2          | Hito 3          |
+| -------------- | -------------- | -------------- | -------------- |
+| Objetivo General | Analisis de línea final de la cancha | Análisis de lineas laterales y línea final de la cancha | Analisis de cancha completa  |
 
-## Objetivos Específicos
-* Objetivo 1: Investigación de las funciones  y herramientas para diferenciación de objetos de interés
+## Objetivos Específicos Hito 1
+* Objetivo 1: Investigación de las funciones y herramientas para diferenciación de objetos de interés
 * Objetivo 2: Pruebas de filtros seleccionados
 * Objetivo 3: Determinación del frame de interés 
 * Objetivo 4: Funciones a utilizar para el frame de interés
 * Objetivo 5: Evaluar rendimiento del procesamiento
 * Objetivo 6: Evaluar mejoras o posibles cambios
-## Hitos
-| Objetivos      | Hito 1          | Hito 2          | Hito 3          |
-| -------------- | -------------- | -------------- | -------------- |
-| Objetivo General | Analisis de línea final de la cancha | Análisis de lineas laterales y línea final de la cancha | Analisis de cancha completa  |
+
 
 
 
@@ -36,17 +37,6 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |O5 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O6 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
-| Objetivo/Logro | Fecha comienzo | Fecha termino |
-|--------------|--------------|--------------|
-| O1 | 25-09-2023 | No terminado |
-| O1.1 | 14-09-2023 | No terminado |
-| O1.2 | 01-10-2023 | No terminado |
-| O2 | 22-09-2023 | No terminado |
-| O2.1 | 25-09-2023 | No terminado |
-| O2.2 | 05-10-2023 | No terminado |
-| O3 | 23-11-2023 | No terminado |
-| O3.1 | 30-11-2023 | No terminado |
-| O4 | No definido | No terminado |
-| O5 | No definido | No terminado |
+
 ## Acerca de los archivos
 Cuando tengamos archivos del proyecto aquí se encontrará una pequeña descripción de cada uno.  
