@@ -24,10 +24,8 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | 01.3 Elección de filtros para la eliminacion de ruido, resaltado de bordes del balón y cambios de intensidad|
 | O1.4 Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
 | 01.5 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|
-
 | 02 Determinación del frame
 | 02.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha
-
 | O2 Estabilización de video, para disminuir el movimiento de este | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
 | O2.1 Investigar sobre métodos que proporcionen una solución | Aguilera | Aguilera 100% | 25-09-2023 | 31-09-2023 | 10% |
 | O2.2 Incorporar posibles soluciones al modelo | Machuca-Caceres | Machuca 50% - Caceres 50% | 05-10-2023 | 20-10-2023 | 0% |
