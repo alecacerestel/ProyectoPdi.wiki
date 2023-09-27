@@ -10,8 +10,7 @@ Similar al VAR del fútbol, este sistema utiliza cámaras y software para determ
 
 
 ## Propuesta de solución
-Desarrollar un sistema basado en procesamiento de imágenes en donde se haga un seguimiento al balon con una cámara para determinar por cual lado de la cancha hace contacto con el suelo y utilizar la cámara que se encuentra apuntando hacia ese sector de la cancha, luego hacer una selección de frame en el video mediante el cual podremos extraer el momento de contacto entre el balón y la superficie para así determinar si es una jugada válida.
-
+Desarrollar un sistema basado en procesamiento de imágenes en donde se haga un seguimiento al balon con una cámara para determinar por cual lado de la cancha hace contacto con el suelo y utilizar la cámara que se encuentra apuntando hacia ese sector de la cancha, luego hacer una selección del frame de este momento mediante el cual podremos extraer el momento de contacto entre el balón y la superficie para así determinar si es una jugada válida.
 
 ## Estado del arte/técnica y sus referencias
 * Filtrado de Imágenes: Utilizar filtros para realzar características específicas. Por ejemplo, se pueden aplicar filtros para resaltar bordes, como los filtros Sobel, Canny o Laplacian, o para detectar cambios en la intensidad de los colores, como, por ejemplo, la función inRange de openCV que ayuda a la segmentación del balón por su color. Cabe mencionar que también se hará uso del filtrado de ruido, y para esto se usará el filtro Gaussiano o filtro de mediana , pues de momento no se prevé un exceso de sal y pimienta en los fotogramas. 
