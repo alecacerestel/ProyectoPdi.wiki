@@ -24,3 +24,5 @@ Si un objeto, como una pelota, se mueve de manera notable, generará grande camb
 
 * Deep learning (Opcional, lo estamos conversando):
 Encontramos un proyecto bastante similar, el cual enseñaba a una computadora a seguir una imagen. Nos parece algo muy útil, pero no entendemos muy bien esta tecnología ni cómo debemos entrenarla. (Dejar el link)
+
+## Referencias y links usados para la investigación
