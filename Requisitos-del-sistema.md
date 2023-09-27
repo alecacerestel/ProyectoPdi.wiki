@@ -52,7 +52,7 @@ En base a lo visto en clases esperamos utilizar como lenguaje de programación p
 Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cambiar a futuro debido a la complejidad). 
 ## Datasets e Imágenes/Videos de Prueba
 Aquí se encontrarán links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
-## Perfiles de usuario
+## Perfiles de usuario (mejorable)
 Ya que nuestro proyecto se enfoca en el volleyball, los usuarios esperados serán participes de este deporte. 
 
 * Árbitros:
