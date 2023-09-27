@@ -8,7 +8,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 * Objetivo 3: Obtener contornos del balón y la línea que marca el área de juego
 * Objetivo 4: Evaluar rendimiento del procesamiento
 * Objetivo 5: Evaluar mejoras o posibles cambios
-##HITOS
+## HITOS
 | Hito1          | Hito2          | Hito3          |
 | -------------- | -------------- | -------------- |
 | Objetivo General | Objetivos Específicos  |
