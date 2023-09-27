@@ -28,7 +28,7 @@ El costo de implementar el sistema no debe ser muy grande, planteamos como objet
 Interfaces externas que el sistema debe satisfacer
 1. Interfaz de cámara:
   * Evento: Captura de video desde la cámara
-  * Respuesta: El sistema debe recibir y procesar el video, logrando identificar momentos claves, tales como el contacto con la línea de juego. 
+  * Respuesta: El sistema debe recibir y procesar el video, logrando identificar momentos claves, tales como el contacto con la superficie del suelo.
 
 2. Interfaz de usuario:
   * Evento: Interacción de los usuarios, tales como iniciar la revisión de un momento en específico.
