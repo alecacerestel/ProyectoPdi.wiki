@@ -26,25 +26,34 @@ El costo de implementar el sistema no debe ser muy grande, planteamos como objet
 ## Requisitos de interfaces
 Interfaces externas que el sistema debe satisfacer
 1. Interfaz de cámara:
-  * Evento:
-  * Respuesta: 
+  * Evento: Captura de video desde la cámara
+  * Respuesta: El sistema debe recibir y procesar el video, logrando identificar momentos claves, tales como el contacto con la línea de juego. 
 
 2. Interfaz de usuario:
-  * Evento:
-  * Respuesta: 
+  * Evento: Interacción de los usuarios, tales como iniciar la revisión de un momento en específico.
+  * Respuesta: El sistema recibe comandos del usuario a través de la interfaz de usuario y responde de acuerdo a las solicitudes, como mostrar la repetición de un punto.
  
 2. Interfaz de configuración:
-  * Evento:
-  * Respuesta: 
+  * Evento: Configuración y calibración del sistema.
+  * Respuesta: El sistema debe permitir la configuración y adaptación de nuevos parámetros, esto con el objetivo de que no sea susceptible a los cambios de luz o algún otro parámetro externo. 
 
 
 ## Requisitos de ambiente
 ## Hardware de desarrollo
+Hardware mínimo necesario para el desarrollo del proyecto. 
+1. Cámaras: 
+Planeamos usar cámaras de teléfonos celulares, pero ya que la calidad de imágenes varias mucho entre dispositivo, decidimos grabar a 1080p a 60 fps, con iso min,max = [100,400], haciendo uso de filtros de densidad neutra dependiendo de la luz, buscamos que la imagen sea lo más similar independiente las condiciones de luz o el espacio. 
+2. Computador:
+El sistema estará pensado para funcionar en una computadora
+3. Equipamiento para instalación:
+Al presentar un proyecto, es sumamente importa la presentación, por lo cual, planeamos instalarnos con un mantel, de manera que la presentación sea más formal y profesional. 
 ## Software de desarrollo
+En base a lo visto en clases esperamos utilizar como lenguaje de programación python, ya que, hay gran variedad de bibliotecas que nos ayudaran a resolver la problemática. 
+Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cambiar a futuro debido a la complejidad). 
 ## Datasets e Imágenes/Videos de Prueba
 Aquí se encontrarán links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
 ## Perfiles de usuario
-Ya que nuestro proyecto se enfoca en el volleyball, los usuariso esperados serán participes de este deporte. 
+Ya que nuestro proyecto se enfoca en el volleyball, los usuarios esperados serán participes de este deporte. 
 
 * Árbitros:
 Los árbitros son el usuario final principal, ya que, utilizarían el sistema para tomar decisiones precisas en situaciones que lo ameriten.
