@@ -12,16 +12,16 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 * Objetivo 5: Evaluar mejoras o posibles cambios
 
 ## Actividades y logros
-|              | responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
+|              | Responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas    | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
-| O1.1 Investigar y determinar qué resultados son los más convenientes para el sistema deseado | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
+| O1.1 Investigar y determinar que resultados son los mas convenientes para el sistema deseado | Aguilera-Cáceres-Cáceres-Machuca-Zamora | | 14-09-2023 | 01-10-2023 | 50% |
 | O1.2 Implementación de estas funciones y métodos | Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
 | O2 Estabilización de video, para disminuir el movimiento de este | Aguilera-Machuca | 40% | 22-09-2023 | 15-10-2023 | 0% |
 | O2.1 Investigar sobre métodos que proporcionen una solución | Aguilera | Aguilera 100% | 25-09-2023 | 31-09-2023 | 10% |
-| O2.3 | Celda 7,2    | Celda 7,3    | Celda 7,4    | Celda 7,5    | Celda 7,6    |
-| O3 Obtener contornos del balón y la línea que marca el área de juego    | Celda 8,2    | Celda 8,3    | Celda 8,4    | Celda 8,5    | Celda 8,6    |
-| O3.1 | Celda 9,2    | Celda 9,3    | Celda 9,4    | Celda 9,5    | Celda 9,6    |
+| O2.2 Incorporar posibles soluciones al modelo | Machuca-Caceres | Machuca 50% - Caceres 50% | 05-10-2023 | 20-10-2023 | 0% |
+| O3 Obtener contornos del balón y la línea que marca el área de juego    | Caceres-Caceres-Machuca | 60% | 23-11-2023 | 30-11-2023 | 0% |
+| O3.1 Encontrar posibles algoritmos para obtecion de contornos| Caceres | Caceres 100% | 23-11-2023 | 30-11-2023 | 0% |
 |O4 Evaluar rendimiento del procesamiento|Caceres-Zamora|40%|No definido|No definido| |
 |O5 Evaluar mejoras o posibles cambios|Aguilera-Machuca|40%|No definido|No definido||
 ## Carta Gantt.
