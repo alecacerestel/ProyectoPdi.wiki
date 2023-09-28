@@ -27,9 +27,9 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | 02 Pruebas de los filtros seleccionados|
 | O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| Aguilera-Cáceres-Cáceres-Machuca-Zamora |  | 01-10-2023 | 01-11-2023 | 10% |
 | 02.2 Prueba de los filtro elegidos sobre los videos elegidos para poder diferenciar la línea de fondo|||31-09-2023|14-10-2023|%
-| 03 Determinación del frame de interés|||-09-2023|-10-2023|%
-| 03.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha|caceres-aguilera-zamora||31-09-2023|14-10-2023|%
-| 03.2 Separar el frame del video original generando un nuevo archivo|||14-10-2023|30-10-2023|
+| 03 Determinación del frame de interés| Aguilera-Caceres-Zamora | 60% |25-09-2023|20-10-2023|%
+| 03.1 Encontrar el frame en  el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha|caceres-aguilera-zamora| Caceres 30% Aguilera 30% Zamora 40% | 31-09-2023 | 14-10-2023 | 15% |
+| 03.2 Separar el frame del video original generando un nuevo archivo| Caceres-Zamora ||13-10-2023|18-10-2023|
 | 03.3 Generar una repetición del frame de interés|||30-10-2023|04-11-2023|%
 | 04 Funciones a utilizar para el frame de interés|||15-10-2023|01-11-2023|%
 | 04.1 Investigación de librerías de Opencv para determinar si el balón esta dentro o fuera de la cancha de juego|||25-09-2023|10-10-2023|
@@ -48,7 +48,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | O2.2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Objetivo 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | O3.1 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Aguilera-Zamora |
-| O3.2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| O3.2 | 13-10-2023 | 18-10-2023 |  |  |  |  |  |  |  |  |  |  |  |  |
 | O3.3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Objetivo 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | O4.1 | 25-09-2023 | 10-10-2023 |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO |  |
