@@ -56,4 +56,4 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | Objetivo 5 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Zamora |
 | Objetivo 6 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Machuca |
 ## Acerca de los archivos
-Cuando tengamos archivos del proyecto aquí se encontrará una pequeña descripción de cada uno.  
+Carpeta interfaz: incluye archivo de jupyter para prototipo inicial de la interfaz y un video de prueba
