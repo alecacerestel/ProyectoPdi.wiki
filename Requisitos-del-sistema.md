@@ -53,8 +53,9 @@ En base a lo visto en clases esperamos utilizar como lenguaje de programación p
 Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cambiar a futuro debido a la complejidad). 
 ## Datasets e Imágenes/Videos de Prueba
 
-Aquí se encontrarán los links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
-[Dataset uusado para entrenamiento](https://universe.roboflow.com/shukur-sabzaliev-bh7pq/volleyball-tracking/dataset/13)
+Aquí se encontrarán los links a distintos repositorios o información que nos pueda ser relevante para el proyecto.
+ 
+[Dataset usado para entrenamiento del modelo YOLOv8](https://universe.roboflow.com/shukur-sabzaliev-bh7pq/volleyball-tracking/dataset/13)
 ## Perfiles de usuario
 
 Ya que nuestro proyecto se enfoca en el voleibol, los usuarios esperados serán participes de este deporte. 
