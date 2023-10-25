@@ -54,6 +54,7 @@ Asimismo, planeamos usar un jupyter notebook que contenga el proyecto (puede cam
 ## Datasets e Imágenes/Videos de Prueba
 
 Aquí se encontrarán los links a distintos repositorios o información que nos pueda ser relevante para el proyecto. 
+[Dataset uusado para entrenamiento](https://universe.roboflow.com/shukur-sabzaliev-bh7pq/volleyball-tracking/dataset/13)
 ## Perfiles de usuario
 
 Ya que nuestro proyecto se enfoca en el voleibol, los usuarios esperados serán participes de este deporte. 
