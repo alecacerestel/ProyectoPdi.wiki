@@ -21,13 +21,13 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |       Actividad | responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas para la diferenciación de los objetos de interés | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
-| O1.1 Investigar métodos asociados a análisis de videos | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 14-09-2023 | 01-10-2023 | 50% |
+| O1.1 Investigar métodos asociados a análisis de videos | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 14-09-2023 | 01-10-2023 | 80% |
 | 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Zamora-Machuca-C.Cáceres |50-50|15-09-2023|25-09-2023 | 100% |
-| 01.3 Elección de filtros para la eliminación de ruido, resaltado de bordes del balón y cambios de intensidad|machuca-C.caceres|100%|28-09-2023|01-10-2023| 20% |
-| 02 Pruebas de los filtros seleccionados| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 0% |
-| O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| C.Cáceres-Machuca-Zamora | 100% | 01-10-2023 | 25-10-2023 | 10% |
-| 02.2 Prueba de los filtros elegidos sobre los videos elegidos para poder diferenciar la línea de fondo| C.Cáceres-Machuca |40%| 31-09-2023 | 14-10-2023 |0%
-| 03 Determinación del frame de interés| Aguilera-A.Cáceres | 60% |25-09-2023|20-10-2023|0%
+| 01.3 Elección de filtros para la eliminación de ruido, resaltado de bordes del balón y cambios de intensidad|machuca-C.caceres|100%|28-09-2023|01-10-2023| 100% |
+| 02 Pruebas de los filtros seleccionados| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 100% |
+| O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| C.Cáceres-Machuca-Zamora | 100% | 01-10-2023 | 25-10-2023 | 90% |
+| 02.2 Prueba de los filtros elegidos sobre los videos elegidos para poder diferenciar la línea de fondo| C.Cáceres-Machuca |40%| 31-09-2023 | 14-10-2023 |100%
+| 03 Determinación del frame de interés| Aguilera-A.Cáceres | 60% |25-09-2023|20-10-2023|50%
 | 03.1 Encontrar el frame en el que ocurre el contacto del balón con la superficie del suelo cercana a la línea de fondo de la cancha|caceres-aguilera-Zamora| Cáceres 30% Aguilera 30% Zamora 40% | 31-09-2023 | 14-10-2023 | 15% |
 | 03.2 Separar el frame del video original generando un nuevo archivo| A.Cáceres |40%|13-10-2023|18-10-2023|0%|
 | 03.3 Generar una repetición del frame de interés| Aguilera-Cáceres |40%|30-10-2023|04-11-2023|0%
