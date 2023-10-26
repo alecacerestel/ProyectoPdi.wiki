@@ -12,6 +12,8 @@ Para poder segmentar la línea, ocupamos dos métodos el primero fue la detecci�
 El código utilizado para esto se adjunta en la carpeta de ...
 
 # Detección y seguimiento del balón
-Utilizamos el grupo de redes neuronales convolucionales Yolov8, el cual contaba con un dataset que contaba con mas de 25.000 imágenes de balones de voleibol, con las cuales se hizo un modelo de entrenamiento para hacer el seguimiento del balón. Este modelo nos entrega las coordenadas en 2D de enq ue parte de encuentra el balón.
+Utilizamos el grupo de redes neuronales convolucionales Yolov8, el cual incluía un dataset que contaba con mas de 25.000 imágenes de balones de voleibol, con las cuales se hizo un modelo de entrenamiento para hacer el seguimiento del balón. Este modelo nos entrega las coordenadas en 2D de enq ue parte de encuentra el balón.
 
 # Geometría Proyectiva
+Para llevar a cabo el uso de esta herramienta es necesario realizar e proceso de calibración de la cámara para obtener asi la matriz de calibración y a su vez el coeficiente de distorsión asociado. Posterior a esto contamos con dos alternativas para proceder: La primera consiste en realizar una proyección de la línea de interés. En cambio la segunda opción es emplear una transformación de perspectiva, lo que nos permitirá mapear las coordenadas del balón en el plano de la cancha.
+ 
