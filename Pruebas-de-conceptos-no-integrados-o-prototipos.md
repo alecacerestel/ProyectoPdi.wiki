@@ -16,6 +16,12 @@ Utilizamos el grupo de redes neuronales convolucionales Yolov8, el cual fue entr
 
 https://github.com/alecacerestel/ProyectoPdi/assets/102261903/3efcc212-baa4-42f3-a9d6-a5ccd5eb890a
 
+Este video fue grabado en el gimnasio de la universidad y el modelo no presenta mayores problemas para detectar el balon, sin embargo, cuando lo probamos en videos en donde se observa la cancha completa con público de fondo, detecta falsos positivos, como por ejemplo en este video obtenido desde Youtube:
+
+
+
+Como resultado de esta prueba de concepto, el modelo funciona relativamente bien pero hay que probar entrenandolo con más épocas y aplicar una lógica para diferenciar el balon "real" de los falsos positivos, y de momento la posible solución a este problema es detectar el balon en base a su trayectoría que suele ser casi siempre recta o parabolica.
+
 # Geometría Proyectiva
 
 Para llevar a cabo el uso de esta herramienta es necesario realizar un proceso de calibración de la cámara para obtener así la matriz de calibración y a su vez el coeficiente de distorsión asociado. Posterior a esto contamos con dos alternativas para proceder: La primera consiste en realizar una proyección de la línea de interés. En cambio la segunda opción es emplear una transformación de perspectiva, lo que nos permitirá mapear las coordenadas del balón en el plano de la cancha.
