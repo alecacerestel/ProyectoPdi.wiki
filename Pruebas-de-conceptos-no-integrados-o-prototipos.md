@@ -25,7 +25,7 @@ Como resultado de esta prueba de concepto, el modelo funciona relativamente bien
 # Geometría Proyectiva
 
 Para llevar a cabo el uso de esta herramienta es necesario realizar un proceso de calibración de la cámara para obtener así la matriz de calibración y a su vez el coeficiente de distorsión asociado. Posterior a esto contamos con dos alternativas para proceder: La primera consiste en realizar una proyección de la línea de interés. En cambio, la segunda opción es emplear una transformación de perspectiva, lo que nos permitirá mapear las coordenadas del balón en el plano de la cancha. 
-Ademas para un buen funcionamiento necesitamos definir un (ROI) que es la región de interés que en nuestro caso es a linea, esta principalmente la tenemos definida con sus coordenadas manuales.
+Ademas para un buen funcionamiento necesitamos definir una (ROI) que es la región de interés que en nuestro caso es la linea, esta principalmente la tenemos definida con sus coordenadas manuales.
 
 ![ROI](https://github.com/alecacerestel/ProyectoPdi/assets/66189800/d57220f2-1818-4d63-95ca-009512775fea)
 
