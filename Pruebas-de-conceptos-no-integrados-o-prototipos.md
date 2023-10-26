@@ -18,7 +18,7 @@ https://github.com/alecacerestel/ProyectoPdi/assets/102261903/3efcc212-baa4-42f3
 
 Este video fue grabado en el gimnasio de la universidad y el modelo no presenta mayores problemas para detectar el balon, sin embargo, cuando lo probamos en videos en donde se observa la cancha completa con público de fondo, detecta falsos positivos, como por ejemplo en este video obtenido desde Youtube:
 
-
+https://github.com/alecacerestel/ProyectoPdi/assets/102261903/a8af189d-7f7c-4360-98c0-8b7a429ab65e
 
 Como resultado de esta prueba de concepto, el modelo funciona relativamente bien pero hay que probar entrenandolo con más épocas y aplicar una lógica para diferenciar el balon "real" de los falsos positivos, y de momento la posible solución a este problema es detectar el balon en base a su trayectoría que suele ser casi siempre recta o parabolica.
 
