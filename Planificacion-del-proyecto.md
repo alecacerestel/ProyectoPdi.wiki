@@ -39,21 +39,27 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 ## Carta Gantt.
 | Objetivo/Logro | Inicio | Final | 25-09-2023 | 02-10-2023 | 09-10-2023 | 16-10-2023 | 23-10-2023 | 30-10-2023 | 06-11-2023 | 13-11-2023 | 20-11-2023 | 27-11-2023 | 04-11-2023 | responsable |
 |--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
-| Objetivo 1 | 25-09-2023 | 04-11-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
-| O1.1 | 14-09-2023 | 01-10-2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
-| O1.2 | 15-09-2023 | 25-09-2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Cáceres-Cáceres |
-| O1.3 | 28-09-2023 | 01-10-2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Cáceres-Machuca |
-| Objetivo 2 | 25-09-2023 | 15-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
-| O2.1 | 01-10-2023 | 25-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
-| O2.2 | 31-09-2023 | 14-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Machuca |
+| Objetivo 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
+| O1.1 | 25/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Zamora |
+| O1.2 | 14/09/2023 | 25-09-2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Cáceres-Cáceres |
+| O1.3 | 15/09/2023 | 25/09/2023 |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Cáceres-Machuca |
+| O1.4 | 14/10/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | C. Cáceres-Machuca-Zamora |
+| O1.5 | 11/10/2023 | 20/11/2023 |  |  |  |  |  |  |  |  |  |  |  | C. Cáceres-Machuca |
+| O2.1 | 01-10-2023 | 25-10-2023 |  |  |  |  |  | FINALIZADO | FINALIZADO |  | FINALIZADO | FINALIZADO | FINALIZADO | C. Cáceres-Machuca-Zamora |
+| O2.2 | 1/10/2023 | 25/10/2023 |  |  |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | C. Cáceres-Machuca |
+| O2.3 | 19/10/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | C. Cáceres-Zamora |
 | Objetivo 3 | 25-09-2023 | 20-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Zamora |
-| O3.1 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Aguilera-Zamora |
-| O3.2 | 13-10-2023 | 18-10-2023 |  |  |  |  |  |  |  |  |  |  || Cáceres-Zamora |
-| O3.3 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres |
-| Objetivo 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Machuca |
+| O3.1 | 31/09/2023 | 14/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Aguilera-Zamora |
+| O3.2 | 13/10/2023 | 18-10-2023 |  |  |  |  |  |  |  |  |  |  || A. Cáceres-Zamora |
+| O3.3 | 30/10/2023 | 4/11/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-A. Cáceres |
+| Objetivo 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres |
 | O4.1 | 25-09-2023 | 10-10-2023 |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Cáceres-Machuca |
 | O4.2 | 22-09-2023 | 15-10-2023 |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Machuca |
-| Objetivo 5 |  |  |  |  |  |  |  |  |  |  |  |  |  | Cáceres-Zamora |
-| Objetivo 6 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Machuca |
+| Objetivo 5 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Zamora |
+| Objetivo 6 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Machuca |
+| Objetivo 5 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Zamora |
+| O7.1 | 13/10/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Caceres-Cáceres-Machuca-Zamora |
+| O7.2 | 13/10/2023 | 24/10/2023 |  |  |  |  |  | FINALIZADO | FINALIZADO |  | FINALIZADO | FINALIZADO | FINALIZADO | A. Cáceres |
+| O7.3 | 13/10/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-A. Caceres |
 ## Acerca de los archivos
 Carpeta interfaz: incluye archivo de jupyter para prototipo inicial de la interfaz y un video de prueba
