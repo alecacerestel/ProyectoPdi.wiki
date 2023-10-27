@@ -4,16 +4,16 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 ## Hitos
 | Objetivos      | Hito 1          | Hito 2          | Hito 3          |
 | -------------- | -------------- | -------------- | -------------- |
-| Objetivo General | Analisis de línea final de la cancha | Análisis de lineas laterales y línea final de la cancha | Analisis de cancha completa  |
+| Objetivo General | Analisis de cancha y balon con filtros | Entrenamiento modelo YoloV8 e interfaz de usuario | Crear sistema que ayude a definir salidas de balon  |
 
-## Objetivos Específicos Hito 1
+## Objetivos Específicos
 * Objetivo 1: Investigación de las funciones y herramientas para diferenciación de objetos de interés
 * Objetivo 2: Pruebas de filtros seleccionados
 * Objetivo 3: Determinación del frame de interés 
 * Objetivo 4: Funciones a utilizar para el frame de interés
 * Objetivo 5: Evaluar rendimiento del procesamiento
 * Objetivo 6: Evaluar mejoras o posibles cambios para el siguiente Hito
-
+* Objetivo 7: Creación de la interfaz de usuario
 
 
 
