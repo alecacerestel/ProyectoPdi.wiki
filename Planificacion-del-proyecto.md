@@ -8,7 +8,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 
 ## Objetivos Específicos
 * Objetivo 1: Investigación de las funciones y herramientas para diferenciación de objetos de interés
-* Objetivo 2: Pruebas de filtros seleccionados
+* Objetivo 2: Detección de objetos de interes
 * Objetivo 3: Determinación del frame de interés 
 * Objetivo 4: Funciones a utilizar para el frame de interés
 * Objetivo 5: Evaluar rendimiento del procesamiento
@@ -26,7 +26,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | 01.3 Elección de filtros para la eliminación de ruido, resaltado de bordes del balón y cambios de intensidad|machuca-C.caceres|100%|28-09-2023|01-10-2023| 100% |
 | 01.4 Investigación de plataformas de machine learning y redes neuronales para seguimiento de balón|machuca-C.caceres|100%|14/10/2023|26/10/2023| 80% |
 | 01.5 Investigación de Geometría Proyectiva|machuca-C.caceres-Zamora|100%|11/10/2023|11/2023| 100% |
-| 02 Pruebas de los filtros seleccionados| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 100% |
+| 02 Detección de objetos de interes| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 100% |
 | O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| C.Cáceres-Machuca-Zamora | 100% | 01-10-2023 | 25-10-2023 | 100% |
 | 02.2 Prueba de los filtros elegidos sobre los videos elegidos para poder diferenciar la línea de fondo| C.Cáceres-Machuca |100%| 31-09-2023 | 15-10-2023 |100%
 | 02.3 O2.3 Pruebas de modelos de machine learning para seguimiento de balón| C.Cáceres-Zamora|100%| 19-10-2023 | 05-12-2023 |80%
