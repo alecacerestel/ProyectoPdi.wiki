@@ -48,16 +48,16 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | O2.1 | 01-10-2023 | 25-10-2023 |  |  |  |  |  | FINALIZADO | FINALIZADO |  | FINALIZADO | FINALIZADO | FINALIZADO | C. Cáceres-Machuca-Zamora |
 | O2.2 | 1/10/2023 | 25/10/2023 |  |  |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | C. Cáceres-Machuca |
 | O2.3 | 19/10/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | C. Cáceres-Zamora |
-| Objetivo 3 | 25-09-2023 | 20-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Zamora |
-| O3.1 | 31/09/2023 | 14/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Aguilera-Zamora |
-| O3.2 | 13/10/2023 | 18-10-2023 |  |  |  |  |  |  |  |  |  |  || A. Cáceres-Zamora |
+| Objetivo 3 | 25-09-2023 | 20-10-2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-A. Cáceres |
+| O3.1 | 31/09/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Aguilera |
+| O3.2 | 13/10/2023 | 31-10-2023 |  |  |  |  |  |  |  |  |  |  || A. Cáceres-Zamora |
 | O3.3 | 30/10/2023 | 4/11/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-A. Cáceres |
 | Objetivo 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres |
 | O4.1 | 25-09-2023 | 10-10-2023 |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Cáceres-Machuca |
 | O4.2 | 22-09-2023 | 15-10-2023 |  |  |  | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | FINALIZADO | Aguilera-Machuca |
 | Objetivo 5 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Zamora |
 | Objetivo 6 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-Cáceres-Cáceres-Machuca-Machuca |
-| Objetivo 5 | 27/09/2023 | 5/12/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Zamora |
+| Objetivo 7 | 13/10/2023 | 26/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Cáceres-Zamora |
 | O7.1 | 13/10/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | A. Caceres-Cáceres-Machuca-Zamora |
 | O7.2 | 13/10/2023 | 24/10/2023 |  |  |  |  |  | FINALIZADO | FINALIZADO |  | FINALIZADO | FINALIZADO | FINALIZADO | A. Cáceres |
 | O7.3 | 13/10/2023 | 31/10/2023 |  |  |  |  |  |  |  |  |  |  |  | Aguilera-A. Caceres |
