@@ -29,4 +29,4 @@ Ademas para un buen funcionamiento necesitamos definir una (ROI) que es la regi�
 
 ![ROI](https://github.com/alecacerestel/ProyectoPdi/assets/66189800/d57220f2-1818-4d63-95ca-009512775fea)
 
- 
+ aquí se muestra la ROI realizada, la cual se le buscaron de manera manual los puntos que delimitan la región de interés, para luego aplicar una mascara negra que es una imagen binaria y de este modo poder eliminar el área que no nos interesa.
