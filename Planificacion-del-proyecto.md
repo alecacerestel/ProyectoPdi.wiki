@@ -19,7 +19,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 
 ## Actividades y logros para Hito 1
 |       Actividad | responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |link|
-|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
+|--------------|--------------|--------------|--------------|--------------|--------------|-----------|
 | O1 investigación de diferentes funciones y herramientas para la diferenciación de los objetos de interés | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
 | O1.1 Investigar métodos asociados a análisis de videos | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 14-09-2023 | 01-10-2023 | 80% |
 | 01.2 Búsqueda de videos o pruebas de cámaras para la obtención de videos sobre la línea de fondo de la cancha de voleibol|Zamora-Machuca-C.Cáceres |50-50|15-09-2023|25-09-2023 | 100% |
