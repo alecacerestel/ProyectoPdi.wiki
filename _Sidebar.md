@@ -4,3 +4,4 @@
 * [Planificación del proyecto](https://github.com/alecacerestel/ProyectoPdi/wiki/Planificacion-del-proyecto)
 * [Pruebas de conceptos no integrados y prototipos](https://github.com/alecacerestel/ProyectoPdi/wiki/Pruebas-de-conceptos-no-integrados-o-prototipos)
 * [Trabajo Futuro, Hito 4](https://github.com/alecacerestel/ProyectoPdi/wiki/Trabajo-futuro,-Hito-4)
+* [Tareas administrativas](https://github.com/alecacerestel/ProyectoPdi/wiki/Tareas-Administrativas)
