@@ -18,7 +18,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 
 
 ## Actividades y logros para Hito 1
-|       Actividad | responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |
+|       Actividad | responsable | Participación equipo | Fecha comienzo | Fecha termino | % de avance |link|
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | O1 investigación de diferentes funciones y herramientas para la diferenciación de los objetos de interés | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 05-12-2023 | 15% |
 | O1.1 Investigar métodos asociados a análisis de videos | Aguilera-Cáceres-Cáceres-Machuca-Zamora | 100% | 14-09-2023 | 01-10-2023 | 80% |
@@ -26,7 +26,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 | 01.3 Elección de filtros para la eliminación de ruido, resaltado de bordes del balón y cambios de intensidad|machuca-C.caceres|100%|28-09-2023|01-10-2023| 100% |
 | 01.4 Investigación de plataformas de machine learning y redes neuronales para seguimiento de balón|machuca-C.caceres|100%|14/10/2023|26/10/2023| 80% |
 | 01.5 Investigación de Geometría Proyectiva|machuca-C.caceres-Zamora|100%|11/10/2023|11/2023| 100% |
-| 02 Detección de objetos de interes| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 100% |
+| 02 Detección de objetos de interes| C.Cáceres-Machuca-Zamora | 100% | 25-09-2023 | 15-10-2023 | 100% |https://github.com/alecacerestel/ProyectoPdi/tree/main/Yolov8%2Binterrfaz
 | O2.1Pruebas de los filtros elegidos sobre videos seleccionados en la actividad anterior para poder diferenciar el balón| C.Cáceres-Machuca-Zamora | 100% | 01-10-2023 | 25-10-2023 | 100% |
 | 02.2 Prueba de los filtros elegidos sobre los videos elegidos para poder diferenciar la línea de fondo| C.Cáceres-Machuca |100%| 31-09-2023 | 15-10-2023 |100%
 | 02.3 O2.3 Pruebas de modelos de machine learning para seguimiento de balón| C.Cáceres-Zamora|100%| 19-10-2023 | 05-12-2023 |80%
@@ -42,7 +42,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |O7 Desarrollo de la interfaz de usuario ||||||
 |O7.1 Diseño de la interfaz de usuario | C. Cáceres-A. Caceres-Machuca-Zamora|100%| 13/10/2023 | 26/10/2023 | 85% |
 |O7.2 Realizar un prototipo de la interfaz de usuario | A. Cáceres|100%| 13-10-2023 | 24-10-2023 | 40% |
-|O7.3 Interfaz funcional para el usuario | Aguilera-A. Caceres - Machuca|100%| 26-10-2023 | 05-12-2023 | 100% | https://github.com/alecacerestel/ProyectoPdi/tree/main/Yolov8%2Binterrfaz
+|O7.3 Interfaz funcional para el usuario | Aguilera-A. Caceres - Machuca|100%| 26-10-2023 | 05-12-2023 | 100% |https://github.com/alecacerestel/ProyectoPdi/tree/main/Yolov8%2Binterrfaz|
 ## Carta Gantt.
 | Objetivo/Logro | Inicio | Final | 25-09-2023 | 02-10-2023 | 09-10-2023 | 16-10-2023 | 23-10-2023 | 30-10-2023 | 06-11-2023 | 13-11-2023 | 20-11-2023 | 27-11-2023 | 04-11-2023 | responsable |
 |--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
