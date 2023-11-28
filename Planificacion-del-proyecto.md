@@ -42,7 +42,7 @@ Desarrollar un sistema basado en procesamiento de imágenes para poder hacer una
 |O7 Desarrollo de la interfaz de usuario ||||||
 |O7.1 Diseño de la interfaz de usuario | C. Cáceres-A. Caceres-Machuca-Zamora|100%| 13/10/2023 | 26/10/2023 | 85% |
 |O7.2 Realizar un prototipo de la interfaz de usuario | A. Cáceres|100%| 13-10-2023 | 24-10-2023 | 40% |
-|O7.3 Interfaz funcional para el usuario | Aguilera-A. Caceres|100%| 26-10-2023 | 05-12-2023 | 70% |
+|O7.3 Interfaz funcional para el usuario | Aguilera-A. Caceres - Machuca|100%| 26-10-2023 | 05-12-2023 | 100% | https://github.com/alecacerestel/ProyectoPdi/tree/main/Yolov8%2Binterrfaz
 ## Carta Gantt.
 | Objetivo/Logro | Inicio | Final | 25-09-2023 | 02-10-2023 | 09-10-2023 | 16-10-2023 | 23-10-2023 | 30-10-2023 | 06-11-2023 | 13-11-2023 | 20-11-2023 | 27-11-2023 | 04-11-2023 | responsable |
 |--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
