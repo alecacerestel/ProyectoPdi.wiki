@@ -7,3 +7,4 @@
 * [Factor diferenciador](https://github.com/alecacerestel/ProyectoPdi/wiki/Factor-diferenciador)
 * [Avance interfaz](https://github.com/alecacerestel/ProyectoPdi/wiki/Avance-interfaz)
 * [Avance homografía](https://github.com/alecacerestel/ProyectoPdi/wiki/Avance-homografia)
+* [Conclusión]()
