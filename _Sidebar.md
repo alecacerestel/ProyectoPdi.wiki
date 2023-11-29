@@ -4,7 +4,6 @@
 * [Planificación del proyecto](https://github.com/alecacerestel/ProyectoPdi/wiki/Planificacion-del-proyecto)
 * [Pruebas de conceptos](https://github.com/alecacerestel/ProyectoPdi/wiki/Pruebas-de-conceptos)
 * [Trabajo Futuro, Hito 4](https://github.com/alecacerestel/ProyectoPdi/wiki/Trabajo-futuro,-Hito-4)
-* [Tareas administrativas](https://github.com/alecacerestel/ProyectoPdi/wiki/Tareas-Administrativas)
 * [Factor diferenciador](https://github.com/alecacerestel/ProyectoPdi/wiki/Factor-diferenciador)
 * [Avance interfaz](https://github.com/alecacerestel/ProyectoPdi/wiki/Avance-interfaz)
 * [Avance homografía](https://github.com/alecacerestel/ProyectoPdi/wiki/Avance-homografia)
