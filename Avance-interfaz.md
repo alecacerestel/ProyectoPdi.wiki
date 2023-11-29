@@ -7,3 +7,7 @@ Hemos implementado con éxito la capacidad de reproducción automática del vide
 ![Captura de pantalla 2023-11-21 161759](https://github.com/alecacerestel/ProyectoPdi/assets/69021623/15181011-5531-4107-ba80-7ad07285f05b)
 
 A pesar de querer mantener una interfaz simple y fácil de usar, aún enfrentamos desafíos en la aplicación de geometría proyectiva en la interfaz, aspecto que identificamos como una prioridad para futuros desarrollos. Actualmente, al aplicar homografía, se abre otra pestaña que nos permite hacerlo y luego se cierra, y nuestra meta es integrar todas estas funciones en la interfaz de usuario previamente presentada.
+
+https://youtu.be/6wESs55BeuE
+
+En el anterior link se puede apreciar el funcionamiento de lo implementado en el proyecto (el archivo es muy grande para ser reproducido por git)
