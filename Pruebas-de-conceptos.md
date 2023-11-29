@@ -34,6 +34,7 @@ En la imagen presentada, se puede apreciar la Región de Interés (ROI) que ha s
 # Videos 
 
 Aunque trabajamos con muchos videos de internet, tambien grabamos nuestros propios videos para probar el sistema. 
+
 [Videos Jugando en cancha con drone](https://usmcl-my.sharepoint.com/personal/alejandro_caceresz_usm_cl/_layouts/15/onedrive.aspx#csf=1&web=1&e=alc7kR&cid=913926a0-efc1-4cb1-a344-92215277bd91&id=%2fpersonal%2falejandro_caceresz_usm_cl%2fDocuments%2fPDI&FolderCTID=0x01200029AF84037E37BF4F813CB403FADC8E25&view=0)
 
 [Videos celular](https://usmcl-my.sharepoint.com/personal/alejandro_caceresz_usm_cl/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falejandro%5Fcaceresz%5Fusm%5Fcl%2FDocuments%2FVideos%20PDI&view=0)
